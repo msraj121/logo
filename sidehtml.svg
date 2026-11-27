@@ -1,0 +1,90 @@
+<svg width="450" height="450" viewBox="0 0 500 500" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF3B0" />
+      <stop offset="30%" stop-color="#D4AF37" />
+      <stop offset="60%" stop-color="#AA771C" />
+      <stop offset="100%" stop-color="#FBF5B7" />
+    </linearGradient>
+
+    
+    <radialGradient id="blueBg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1E4D92" />
+      <stop offset="65%" stop-color="#0A1931" />
+      <stop offset="100%" stop-color="#040B14" />
+    </radialGradient>
+
+    
+    <linearGradient id="silverBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="50%" stop-color="#A8D0E6" />
+      <stop offset="100%" stop-color="#4A90E2" />
+    </linearGradient>
+
+    
+    <path id="topArc" d="M 75,250 A 175,175 0 1,1 425,250" />
+    <path id="bottomArc" d="M 425,250 A 175,175 0 1,1 75,250" />
+    
+    
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000" flood-opacity="0.7" />
+    </filter>
+  </defs>
+
+  
+  <circle cx="250" cy="250" r="240" fill="#060D1A" stroke="url(#goldGrad)" stroke-width="6" />
+  <circle cx="250" cy="250" r="218" fill="none" stroke="url(#goldGrad)" stroke-width="18" />
+  <circle cx="250" cy="250" r="198" fill="url(#blueBg)" stroke="#060D1A" stroke-width="4" />
+
+  
+  <g opacity="0.15" stroke="#4DA8DA" stroke-width="2">
+    <line x1="250" y1="52" x2="250" y2="448" />
+    <line x1="52" y1="250" x2="448" y2="250" />
+    <line x1="110" y1="110" x2="390" y2="390" />
+    <line x1="390" y1="110" x2="110" y2="390" />
+  </g>
+
+  
+  <text fill="url(#goldGrad)" font-family="Arial, sans-serif" font-weight="bold" font-size="22" letter-spacing="3">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">★ LUCKY 1WIN ★</textPath>
+  </text>
+
+  
+  <text fill="url(#goldGrad)" font-family="Arial, sans-serif" font-weight="bold" font-size="22" letter-spacing="3">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">★ LUCKY 1WIN ★</textPath>
+  </text>
+
+  
+  <text x="48" y="258" fill="url(#goldGrad)" font-size="24" text-anchor="middle">★</text>
+  <text x="452" y="258" fill="url(#goldGrad)" font-size="24" text-anchor="middle">★</text>
+
+  
+  <path d="M 165,165 L 335,165 L 325,270 C 315,320 250,355 250,355 C 250,355 185,320 175,270 Z" fill="#071326" stroke="url(#goldGrad)" stroke-width="7" filter="url(#shadow)" />
+
+  
+  <text x="225" y="295" fill="url(#goldGrad)" font-family="Arial Black, sans-serif" font-weight="900" font-size="145" text-anchor="middle">1</text>
+  <text x="275" y="250" fill="url(#goldGrad)" font-size="34" text-anchor="middle">★</text>
+  <text x="275" y="290" fill="url(#goldGrad)" font-size="24" text-anchor="middle">★</text>
+
+  
+  <g filter="url(#shadow)">
+    <text x="250" y="148" fill="#060D1A" stroke="#060D1A" stroke-width="14" stroke-linejoin="round" font-family="&#39;Arial Black&#39;, Impact, sans-serif" font-style="italic" font-weight="900" font-size="76" text-anchor="middle">Lucky</text>
+    <text x="250" y="148" fill="#FFFFFF" font-family="&#39;Arial Black&#39;, Impact, sans-serif" font-style="italic" font-weight="900" font-size="76" text-anchor="middle">Lucky</text>
+  </g>
+
+  
+  <g filter="url(#shadow)">
+    <text x="250" y="365" stroke="#060D1A" stroke-width="12" stroke-linejoin="round" font-family="&#39;Arial Black&#39;, Impact, sans-serif" font-style="italic" font-weight="900" font-size="82" text-anchor="middle">
+      <tspan fill="url(#silverBlue)">1</tspan><tspan fill="url(#goldGrad)">win</tspan>
+    </text>
+    <text x="250" y="365" font-family="&#39;Arial Black&#39;, Impact, sans-serif" font-style="italic" font-weight="900" font-size="82" text-anchor="middle">
+      <tspan fill="url(#silverBlue)">1</tspan><tspan fill="url(#goldGrad)">win</tspan>
+    </text>
+  </g>
+
+  
+  <text x="250" y="396" fill="#FFFFFF" font-family="Arial, sans-serif" font-weight="bold" font-size="15" letter-spacing="2" text-anchor="middle" filter="url(#shadow)">
+    BET | WIN | REPEAT
+  </text>
+</svg>
